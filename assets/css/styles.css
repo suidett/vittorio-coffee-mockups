@@ -1,0 +1,336 @@
+/* ============================================================
+   VITTORIO COFFEE - Estilos personalizados
+   ============================================================ */
+
+/* ---- 1. Variables de color (paleta del proyecto) ---- */
+:root {
+  --vc-primary: #6b4226;       /* Café oscuro (logo) */
+  --vc-primary-dark: #4a2c1a;  /* Café muy oscuro (hover) */
+  --vc-primary-light: #8b5a3c; /* Café medio */
+  --vc-accent: #c08552;        /* Café claro / dorado */
+  --vc-leaf: #5a7d3a;          /* Verde hoja del logo */
+  --vc-bg: #fafafa;            /* Fondo principal */
+  --vc-surface: #ffffff;       /* Cards, modales */
+  --vc-text: #2b2b2b;          /* Texto principal */
+  --vc-muted: #8a8a8a;         /* Texto secundario */
+  --vc-border: #e8e0d6;        /* Bordes suaves */
+  --vc-shadow: 0 4px 12px rgba(107, 66, 38, 0.08);
+
+  /* Override Bootstrap variables */
+  --bs-primary: #6b4226;
+  --bs-primary-rgb: 107, 66, 38;
+  --bs-body-color: var(--vc-text);
+  --bs-body-bg: var(--vc-bg);
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* ---- 2. Tipografía base ---- */
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--vc-bg);
+  color: var(--vc-text);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6, .display-font {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--vc-primary);
+  font-weight: 600;
+}
+
+a {
+  color: var(--vc-primary);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--vc-accent);
+}
+
+/* ---- 3. Header ---- */
+.site-header {
+  background: var(--vc-surface);
+  border-bottom: 1px solid var(--vc-border);
+  padding: 0.75rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  box-shadow: var(--vc-shadow);
+}
+
+.site-header .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--vc-primary);
+}
+.site-header .navbar-brand img {
+  height: 42px;
+  width: auto;
+}
+
+.site-header .nav-link {
+  color: var(--vc-text);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
+.site-header .nav-link:hover {
+  color: var(--vc-primary);
+}
+
+.site-header .btn-cart {
+  position: relative;
+  color: var(--vc-text);
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  padding: 0.5rem 0.75rem;
+}
+.site-header .btn-cart .badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: var(--vc-primary);
+  color: #fff;
+  font-size: 0.65rem;
+  padding: 0.2em 0.45em;
+}
+
+/* ---- 4. Botones ---- */
+.btn-primary {
+  background: var(--vc-primary);
+  border-color: var(--vc-primary);
+  font-weight: 500;
+  padding: 0.6rem 1.5rem;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--vc-primary-dark);
+  border-color: var(--vc-primary-dark);
+}
+
+.btn-outline-primary {
+  color: var(--vc-primary);
+  border-color: var(--vc-primary);
+}
+.btn-outline-primary:hover {
+  background: var(--vc-primary);
+  border-color: var(--vc-primary);
+}
+
+/* ---- 5. Hero ---- */
+.hero {
+  background: linear-gradient(135deg, #f7efe5 0%, #e8d8c4 100%);
+  padding: 4rem 0;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 3.2rem;
+  margin-bottom: 0.5rem;
+}
+.hero .lead {
+  font-size: 1.2rem;
+  color: var(--vc-primary-light);
+  margin-bottom: 2rem;
+}
+.hero img.hero-logo {
+  height: 180px;
+  width: auto;
+  margin-bottom: 1.5rem;
+}
+
+/* ---- 6. Sección categorías ---- */
+.category-card {
+  background: var(--vc-surface);
+  border: 1px solid var(--vc-border);
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--vc-text);
+  display: block;
+}
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--vc-shadow);
+  color: var(--vc-primary);
+}
+.category-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.category-card .name {
+  font-weight: 600;
+  font-family: 'Playfair Display', serif;
+}
+
+/* ---- 7. Product cards ---- */
+.product-card {
+  background: var(--vc-surface);
+  border: 1px solid var(--vc-border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--vc-shadow);
+}
+.product-card .img-wrap {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--vc-bg);
+}
+.product-card .img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product-card .body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.product-card .name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--vc-primary);
+  margin-bottom: 0.25rem;
+}
+.product-card .price {
+  font-weight: 600;
+  color: var(--vc-text);
+  margin-bottom: 0.5rem;
+}
+.product-card .rating {
+  font-size: 0.85rem;
+  color: var(--vc-muted);
+  margin-bottom: 0.75rem;
+}
+.product-card .rating .star {
+  color: #e4b04a;
+}
+.product-card .btn-wrap {
+  margin-top: auto;
+}
+
+/* ---- 8. Section titles ---- */
+.section-title {
+  font-size: 1.8rem;
+  margin: 3rem 0 1.5rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--vc-accent);
+  border-radius: 2px;
+}
+
+/* ---- 9. Footer ---- */
+.site-footer {
+  background: var(--vc-primary);
+  color: #f0e6dc;
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 4rem;
+}
+.site-footer a {
+  color: #f0e6dc;
+}
+.site-footer a:hover {
+  color: #fff;
+}
+.site-footer .footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.site-footer .copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+  color: rgba(240, 230, 220, 0.7);
+}
+
+/* ---- 10. Admin sidebar ---- */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+}
+.admin-sidebar {
+  width: 240px;
+  background: var(--vc-primary);
+  color: #fff;
+  padding: 1.5rem 0;
+  flex-shrink: 0;
+}
+.admin-sidebar .brand {
+  padding: 0 1.5rem 1.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+}
+.admin-sidebar .nav-link {
+  color: rgba(255,255,255,0.85);
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border-left: 3px solid transparent;
+}
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border-left-color: var(--vc-accent);
+}
+.admin-main {
+  flex: 1;
+  padding: 2rem;
+  background: var(--vc-bg);
+}
+
+/* ---- 11. Badges de estado ---- */
+.badge-estado {
+  display: inline-block;
+  padding: 0.3em 0.7em;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.badge-estado.pendiente { background: #fff3cd; color: #856404; }
+.badge-estado.preparacion { background: #cce5ff; color: #004085; }
+.badge-estado.listo { background: #d4edda; color: #155724; }
+.badge-estado.entregado { background: #e2e3e5; color: #383d41; }
+.badge-estado.cancelado { background: #f8d7da; color: #721c24; }
+
+/* ---- 12. Responsive ---- */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero img.hero-logo { height: 120px; }
+  .section-title { font-size: 1.4rem; }
+  .admin-sidebar {
+    position: fixed;
+    transform: translateX(-100%);
+    transition: transform 0.3s;
+    z-index: 1030;
+    height: 100vh;
+  }
+  .admin-sidebar.open { transform: translateX(0); }
+}

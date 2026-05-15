@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vittorio Coffee — Pedido VC-2026-0247</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Vittorio Coffee">
+          Vittorio Coffee
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <a href="carrito.html" class="btn-cart"><i class="bi bi-bag"></i></a>
+            <div class="dropdown">
+              <button class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown">
+                <i class="bi bi-person-circle me-1"></i> Hola, Juan
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="cuenta.html">Mi cuenta</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="index.html"><i class="bi bi-box-arrow-right me-2"></i>Cerrar sesión</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container py-4">
+
+    <a href="cuenta.html" class="d-inline-block mb-3"><i class="bi bi-arrow-left"></i> Mis pedidos</a>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+      <div>
+        <h1 class="mb-1">Pedido VC-2026-0247</h1>
+        <small class="text-muted">06 de mayo 2026 — 14:32</small>
+      </div>
+      <span class="badge-estado listo fs-6">Listo para retirar</span>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Ítems -->
+      <div class="col-lg-8">
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-bag me-2"></i>Ítems del pedido</h5>
+
+            <div class="d-flex align-items-center gap-3 py-3 border-bottom">
+              <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=120&h=120&fit=crop" class="rounded" style="width:60px;height:60px;object-fit:cover" alt="Latte">
+              <div class="flex-grow-1">
+                <div class="fw-semibold">Latte (12 oz) × 2</div>
+                <small class="text-muted">+ Crema · "sin azúcar"</small>
+              </div>
+              <div class="text-end fw-bold">$7.400</div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 py-3">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=120&h=120&fit=crop" class="rounded" style="width:60px;height:60px;object-fit:cover" alt="Cheesecake">
+              <div class="flex-grow-1">
+                <div class="fw-semibold">Cheesecake × 1</div>
+              </div>
+              <div class="text-end fw-bold">$4.500</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="resena.html" class="btn btn-outline-primary">
+          <i class="bi bi-star me-1"></i> Dejar reseña sobre estos productos
+        </a>
+      </div>
+
+      <!-- Pago / Total -->
+      <div class="col-lg-4">
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-credit-card me-2"></i>Pago</h5>
+            <div class="d-flex justify-content-between mb-2">
+              <span>Subtotal</span>
+              <span>$11.900</span>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between mb-3">
+              <strong>Total</strong>
+              <strong class="text-primary fs-5">$11.900</strong>
+            </div>
+
+            <div class="small">
+              <div class="text-muted">Método de pago</div>
+              <div class="mb-2">Mercado Pago</div>
+
+              <div class="text-muted">Estado del pago</div>
+              <span class="badge-estado listo">Pagado ✓</span>
+
+              <div class="text-muted mt-2">Referencia MP</div>
+              <code class="small">12345678901</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="footer-brand">Vittorio Coffee</div>
+          <p class="small mb-0">Café de especialidad desde 2017.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6>Navegación</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="login.html">Iniciar sesión</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6>Síguenos</h6>
+          <div class="d-flex gap-3 fs-5">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright text-center">© 2026 Vittorio Coffee. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

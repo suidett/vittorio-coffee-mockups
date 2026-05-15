@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vittorio Coffee — Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Vittorio Coffee">
+          Vittorio Coffee
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <a href="carrito.html" class="btn-cart"><i class="bi bi-bag-fill"></i><span class="badge rounded-pill">2</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container py-4">
+
+    <h1 class="section-title">Finalizar pedido</h1>
+
+    <form>
+      <div class="row g-4">
+
+        <!-- Columna izquierda: formularios -->
+        <div class="col-lg-7">
+
+          <!-- Datos de contacto -->
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title mb-3"><i class="bi bi-person me-2"></i>Datos de contacto</h5>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input type="tel" class="form-control" id="telefono" placeholder="+56 9 1234 5678" required>
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="email" required>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Método de pago -->
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title mb-3"><i class="bi bi-credit-card me-2"></i>Método de pago</h5>
+
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="radio" name="metodo" id="pago-online" value="online_mp" checked>
+                <label class="form-check-label" for="pago-online">
+                  <strong>Pago online (Mercado Pago)</strong>
+                  <div class="small text-muted">Pagas ahora con tarjeta o transferencia. Tu pedido se confirma al recibir el pago.</div>
+                </label>
+              </div>
+
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="radio" name="metodo" id="pago-local" value="local">
+                <label class="form-check-label" for="pago-local">
+                  <strong>Pago en local al retirar</strong>
+                  <div class="small text-muted">Eliges cómo pagar cuando vayas a buscar tu pedido.</div>
+                </label>
+              </div>
+
+              <div class="ms-4 mt-2 ps-3 border-start">
+                <div class="form-check"><input class="form-check-input" type="radio" name="local-tipo" id="efectivo"><label class="form-check-label small" for="efectivo">Efectivo</label></div>
+                <div class="form-check"><input class="form-check-input" type="radio" name="local-tipo" id="transferencia"><label class="form-check-label small" for="transferencia">Transferencia</label></div>
+                <div class="form-check"><input class="form-check-input" type="radio" name="local-tipo" id="tarjeta-local"><label class="form-check-label small" for="tarjeta-local">Tarjeta en local</label></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Observaciones -->
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title mb-3"><i class="bi bi-chat-left-text me-2"></i>Observaciones</h5>
+              <textarea class="form-control" rows="3" placeholder="Algún detalle especial para tu pedido..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: resumen -->
+        <div class="col-lg-5">
+          <div class="card" style="position: sticky; top: 90px;">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Resumen</h5>
+
+              <div class="d-flex justify-content-between mb-2">
+                <span>2 × Latte (12 oz) + Crema</span>
+                <span>$7.400</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span>1 × Cheesecake</span>
+                <span>$4.500</span>
+              </div>
+
+              <hr>
+
+              <div class="d-flex justify-content-between mb-2">
+                <span>Subtotal</span>
+                <span>$11.900</span>
+              </div>
+
+              <hr>
+
+              <div class="d-flex justify-content-between mb-3">
+                <strong>Total</strong>
+                <strong class="text-primary fs-4">$11.900</strong>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100 mb-2">
+                Confirmar pedido <i class="bi bi-check2 ms-1"></i>
+              </button>
+              <a href="carrito.html" class="btn btn-outline-secondary w-100">
+                <i class="bi bi-arrow-left"></i> Volver al carrito
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </form>
+
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="footer-brand">Vittorio Coffee</div>
+          <p class="small mb-0">Café de especialidad desde 2017.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6>Navegación</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="login.html">Iniciar sesión</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6>Síguenos</h6>
+          <div class="d-flex gap-3 fs-5">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright text-center">© 2026 Vittorio Coffee. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
